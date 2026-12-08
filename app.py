@@ -217,6 +217,10 @@ hr {border-color:rgba(90,145,160,.16);}
   .block-container {padding:1.3rem 1rem 2rem;}
   .hero-title {letter-spacing:-1px;}
 }
+            /* Add spacing between dashboard panels and tables */
+div[data-testid="stDataFrame"] {
+    margin-top: 20px !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
